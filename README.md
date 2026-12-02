@@ -14,13 +14,13 @@ I enjoy working on hands-on projects that bring together hardware and software, 
 
 ## 🛠️ Technical Skills
 
-**Hardware:** Circuit prototyping, soldering, electronic component integration, multimeter testing and troubleshooting
+**Hardware:** Circuit prototyping, soldering, electronic component integration, multimeter testing and troubleshooting, Arduino & ESP32
 
 **Design & Engineering:** KiCad, Altium Designer, circuit schematics, PCB layout, SolidWorks
 
-**Programming:** C, C++, Python, Arduino, ESP32
+**Programming:** C, C++, Python
 
-**Tools & Equipment:** Digital multimeter, soldering iron, hand tools
+**Tools & Equipment:** Digital multimeter, power supply, oscilloscope, soldering iron, hand tools
 
 ## 📂 Featured Projects
 
