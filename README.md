@@ -10,7 +10,7 @@ I enjoy working on hands-on projects that bring together hardware and software, 
 - Circuit analysis and power electronics
 - Embedded systems and microcontrollers
 - Electronics repair and troubleshooting
-- Sustainability and circular electronics
+- Sustainability and modular & circular electronics
 
 ## 🛠️ Technical Skills
 
